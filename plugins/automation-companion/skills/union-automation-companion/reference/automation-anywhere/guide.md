@@ -1,9 +1,9 @@
 # Automation Anywhere to Union
 
 > Part of the `union-automation-companion` skill: the guide for people who speak Automation Anywhere.
-> `SKILL.md` decides whether to talk or to build. While the person is only describing or
-> asking, use this guide to understand and answer; the rules below about building and
-> running apply once they have asked for it to be built.
+> **Do not build from this guide until the person has explicitly asked for it to be built**
+> (`SKILL.md`, "Talk first. Build only when told."). Until then, use it only to understand
+> and answer; every rule below about writing, running and deploying waits for that ask.
 
 Automation Anywhere (Automation 360) runs bots: a Task Bot is a list of actions built in the Bot
 editor, deployed from the Control Room to a Bot Runner machine that clicks and types through
@@ -22,7 +22,8 @@ Automation Anywhere is being replaced by Union; there is no hybrid end state.
 - Build one task per step of their automation, so the run page mirrors the bot or flow they know.
 - Write Flyte 2 only: `import flyte`, `flyte.TaskEnvironment`, `@env.task`. Never `flytekit`,
   `@workflow` or `@dynamic`.
-- Finish the job: run locally, then on Union, and give the run link. Read logs yourself.
+- Once the person has explicitly asked for it to be built, finish the job: run locally, then
+  on Union, and give the run link. Read logs yourself. Until then, write and run nothing.
 - Credentials: ask the user to create the secret with `flyte create secret <NAME>` and use only
   its name. Never ask for or print a secret value.
 - Where the source feature has no Union equivalent, say so in one sentence and offer the closest
